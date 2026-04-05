@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Language Detection</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+    </div>
+
+    <main class="container">
+        <header class="header">
+            <h1 class="gradient-text">Sign Language Detection</h1>
+            <p class="subtitle">Real-time ASL translation using Neural Networks</p>
+        </header>
+
+        <section class="video-section">
+            <div class="glass-panel video-container">
+                <div class="video-wrapper">
+                    <img id="video-feed" src="{{ url_for('video_feed') }}" alt="Webcam Feed">
+                </div>
+                <div class="status-indicator">
+                    <span class="dot"></span>
+                    <span class="text">Live Prediction Active</span>
+                </div>
+            </div>
+            
+            <div class="glass-panel info-panel">
+                <h2>How it works</h2>
+                <div class="instructions">
+                    <div class="instruction-step">
+                        <div class="icon">🖐️</div>
+                        <p>Position your hand clearly in the center box of the camera frame.</p>
+                    </div>
+                    <div class="instruction-step">
+                        <div class="icon">✨</div>
+                        <p>Hold the sign steady. The model will analyze the frame and show the predicted letter.</p>
+                    </div>
+                </div>
+                
+                <div class="supported-signs">
+                    <h3>Supported Signs</h3>
+                    <p>A-Z (except J and Z which require motion), Space, Del, Nothing</p>
+                </div>
+            </div>
+        </section>
+        
+        <footer class="footer">
+            <p>Powered by TensorFlow & Flask</p>
+        </footer>
+    </main>
+</body>
+</html>

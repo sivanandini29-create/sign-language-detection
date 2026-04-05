@@ -1,0 +1,13 @@
+mediapipe_crops/
+*.pth
+best_*.pth
+__pycache__/
+*.pyc
+venv/
+env/
+confusion_matrix.png
+training_curves.png
+*.jpg
+*.jpeg
+*.png
+sign_language_model.keras
